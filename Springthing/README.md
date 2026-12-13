@@ -3,7 +3,7 @@
 A 4-page website for **Spring Thing**, a fictional neighborhood flower & plant studio.
 Built with HTML, one external CSS file (flexbox layouts), and a little optional JavaScript.
 
-**Live site:** `https://<your-github-username>.github.io/spring-thing/` ← replace after publishing
+**Live site:** https://kavyajlu09244.github.io/springthing/
 
 ## Pages
 | Page | File | What's on it |

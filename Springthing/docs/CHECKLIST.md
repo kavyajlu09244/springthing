@@ -28,7 +28,7 @@
 - [ ] Zip the master folder: right-click `Springthing` → *Send to* → *Compressed (zipped) folder*
 
 ## What to submit
-1. Hosted link: `https://<username>.github.io/spring-thing/`
+1. Hosted link: https://kavyajlu09244.github.io/springthing/
 2. `Springthing.zip`
 3. Screen-recorded demo (Windows: **Win + Alt + R** with Xbox Game Bar, or **Snipping Tool → Record**)
 4. Bonus: `docs/AI-PROCESS-NOTE.md` + design link (Figma) if you made one
