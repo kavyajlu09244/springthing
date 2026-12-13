@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <ellipse id="lf" cx="200" cy="62" rx="12" ry="26"/>
+    <g id="fl">
+      <circle cx="200" cy="58" r="11" fill="#f4a6a0"/>
+      <circle cx="200" cy="58" r="4" fill="#f6d97a"/>
+    </g>
+  </defs>
+  <rect width="400" height="300" fill="#e9efe4"/>
+  <rect x="120" y="0" width="160" height="300" fill="#5f7f5a" opacity="0.25"/>
+  <line x1="200" y1="0" x2="200" y2="58" stroke="#c9a46a" stroke-width="3"/>
+  <circle cx="200" cy="150" r="88" fill="none" stroke="#4c6a48" stroke-width="26"/>
+  <g fill="#7fa070">
+    <use href="#lf" transform="rotate(0 200 150)"/><use href="#lf" transform="rotate(30 200 150)"/>
+    <use href="#lf" transform="rotate(60 200 150)"/><use href="#lf" transform="rotate(90 200 150)"/>
+    <use href="#lf" transform="rotate(120 200 150)"/><use href="#lf" transform="rotate(150 200 150)"/>
+    <use href="#lf" transform="rotate(180 200 150)"/><use href="#lf" transform="rotate(210 200 150)"/>
+    <use href="#lf" transform="rotate(240 200 150)"/><use href="#lf" transform="rotate(270 200 150)"/>
+    <use href="#lf" transform="rotate(300 200 150)"/><use href="#lf" transform="rotate(330 200 150)"/>
+  </g>
+  <g fill="#a8c49a">
+    <use href="#lf" transform="rotate(15 200 150)"/><use href="#lf" transform="rotate(75 200 150)"/>
+    <use href="#lf" transform="rotate(135 200 150)"/><use href="#lf" transform="rotate(195 200 150)"/>
+    <use href="#lf" transform="rotate(255 200 150)"/><use href="#lf" transform="rotate(315 200 150)"/>
+  </g>
+  <use href="#fl" transform="rotate(-40 200 150)"/>
+  <use href="#fl" transform="rotate(20 200 150)"/>
+  <use href="#fl" transform="rotate(80 200 150)"/>
+  <use href="#fl" transform="rotate(-100 200 150)"/>
+  <!-- bow -->
+  <path d="M200 238 l-30 -16 v32 z" fill="#e8737a"/>
+  <path d="M200 238 l30 -16 v32 z" fill="#e8737a"/>
+  <path d="M196 240 l-14 40 h10 l8 -30 z M204 240 l14 40 h-10 l-8 -30 z" fill="#c95562"/>
+  <circle cx="200" cy="238" r="8" fill="#c95562"/>
+</svg>

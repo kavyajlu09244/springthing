@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <g id="rosette">
+      <g fill="#8fb38a">
+        <ellipse rx="11" ry="30" transform="rotate(0)"/>
+        <ellipse rx="11" ry="30" transform="rotate(45)"/>
+        <ellipse rx="11" ry="30" transform="rotate(90)"/>
+        <ellipse rx="11" ry="30" transform="rotate(135)"/>
+      </g>
+      <g fill="#a8c49a">
+        <ellipse rx="8" ry="20" transform="rotate(22)"/>
+        <ellipse rx="8" ry="20" transform="rotate(67)"/>
+        <ellipse rx="8" ry="20" transform="rotate(112)"/>
+        <ellipse rx="8" ry="20" transform="rotate(157)"/>
+      </g>
+      <circle r="7" fill="#c7dcb9"/>
+    </g>
+  </defs>
+  <rect width="400" height="300" fill="#eef3ea"/>
+  <rect x="0" y="240" width="400" height="60" fill="#e4d6c4"/>
+  <!-- pots -->
+  <path d="M60 180 h90 l-12 70 h-66 z" fill="#c9774f"/>
+  <rect x="55" y="172" width="100" height="16" rx="4" fill="#b8673f"/>
+  <path d="M160 170 h90 l-12 80 h-66 z" fill="#e3a07a"/>
+  <rect x="155" y="162" width="100" height="16" rx="4" fill="#d18f69"/>
+  <path d="M260 185 h80 l-10 65 h-60 z" fill="#c9774f"/>
+  <rect x="255" y="177" width="90" height="16" rx="4" fill="#b8673f"/>
+  <!-- plants -->
+  <use href="#rosette" transform="translate(105 160)"/>
+  <use href="#rosette" transform="translate(205 145) scale(1.15)"/>
+  <use href="#rosette" transform="translate(300 165) scale(0.9)"/>
+  <circle cx="205" cy="145" r="4" fill="#f4a6a0"/>
+</svg>
