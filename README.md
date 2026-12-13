@@ -1,22 +1,28 @@
 # Spring Thing 🌷
 
-A 4-page website for **Spring Thing**, a fictional neighborhood flower and plant studio.
+Website for **Spring Thing**, a small flower and plant shop.
 Final project for UI UX Web Coding, BDes Semester 5.
 
 **Live site:** https://kavyajlu09244.github.io/springthing/
 
-## What's in this repo
+## Pages
+
+| Page | File |
+|---|---|
+| Home | [`Realistic.dc.html`](Realistic.dc.html) |
+| Collections | [`Collections.dc.html`](Collections.dc.html) |
+
+`index.html` opens the home page when someone visits the live link.
+
+## Other files
 
 | Path | What it is |
 |---|---|
-| [`Springthing/`](Springthing/) | The website: `index.html`, `about.html`, `shop.html`, `contact.html`, plus `css/`, `js/` and `images/` |
-| [`Springthing/docs/`](Springthing/docs/) | Project plan, final checklist and AI process note |
-| [`Springthing/home-page-realistic/`](Springthing/home-page-realistic/) | Design mockup of the home page |
-| `index.html` | Redirects the live link to the site inside `Springthing/` |
+| `assets/` | Images used on both pages |
+| `vendor/` | Fonts and the scripts the pages need to run |
+| `support.js` | Script that draws the pages in the browser |
 
-## Built with
-- HTML with one external CSS file (`Springthing/css/style.css`), laid out with flexbox
-- A little JavaScript for the phone menu and contact form checks
-- VS Code with Live Server
+## Run it locally
 
-See [`Springthing/README.md`](Springthing/README.md) for the full project details.
+Open the folder in VS Code and use **Live Server** on `index.html`,
+or double-click `Realistic.dc.html`.
