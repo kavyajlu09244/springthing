@@ -2,12 +2,268 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Spring Thing</title>
-  <!-- Send visitors to the home page design. -->
-  <meta http-equiv="refresh" content="0; url=Realistic.dc.html">
-  <link rel="canonical" href="Realistic.dc.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spring Thing – A pocketful of sunshine</title>
+  <meta name="description" content="Handmade, personalised pouches from Bhopal. Pick your fabric and add your name.">
+  <link rel="icon" href="images/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&family=Unbounded:wght@300;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <p>Opening <a href="Realistic.dc.html">Spring Thing</a>…</p>
+
+  <!-- ===== HEADER / MENU ===== -->
+  <header class="container site-header">
+    <nav class="main-nav" aria-label="Main menu">
+      <a href="#shop" class="active">Shop <span class="nav-dot" aria-hidden="true">→</span></a>
+      <a href="collections.html">Collections</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="index.html" class="logo-text">Spring Thing</a>
+
+    <div class="header-actions">
+      <a href="collections.html" class="icon-btn" aria-label="Search all pouches">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      </a>
+      <button type="button" class="icon-btn" id="bag-button" aria-label="Open bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="bag-count" id="bag-count" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== BANNER / HERO ===== -->
+    <section class="container narrow hero" id="top">
+      <div class="hero-panel-top" aria-hidden="true"></div>
+      <div class="hero-panel" aria-hidden="true"></div>
+
+      <h1 class="hero-title">Pocketful of sunshine</h1>
+
+      <img class="hero-img" src="images/hero-pouch.webp" alt="Quilted pink gingham box pouch with a gold zip and three embroidered strawberries">
+
+      <p class="hero-price">from <strong>Rs 349</strong></p>
+
+      <div class="hero-foot">
+        <div class="btn-row">
+          <a href="#contact" class="btn">Customise it <span aria-hidden="true">↗</span></a>
+          <button type="button" class="btn js-add" data-name="Medium Box Pouch" data-price="349" data-label="Add to bag">Add to bag</button>
+        </div>
+        <p><b>Cute things deserve a place of their own.</b><br>Pink gingham, tiny strawberries and handmade charm. Personalise it with your initials and make it yours.</p>
+      </div>
+    </section>
+
+    <div class="container narrow"><hr class="divider"></div>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="container about-row" id="about">
+      <div class="about-label">
+        <span>About us</span>
+        <span>What we do</span>
+      </div>
+      <div class="about-text">
+        <p>At Spring Thing, we turn everyday pouches into little pieces of joy. From playful fabrics and cute prints to tiny embroideries and personal touches, every piece is thoughtfully handmade.</p>
+        <a href="#story" class="arrow-link">
+          <span class="btn btn-pink">Learn more</span>
+          <span class="arrow-circle" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCTS: NEW ARRIVALS ===== -->
+    <section class="arrivals" id="shop">
+      <div class="container">
+        <div class="arrivals-head">
+          <span>Customer favourites</span>
+          <h2>NEW ARRIVALS</h2>
+          <span>Bestsellers</span>
+        </div>
+
+        <div class="carousel">
+          <button type="button" class="carousel-btn" id="prev-btn" aria-label="Previous pouches">←</button>
+
+          <div class="carousel-track" id="carousel-track">
+            <article class="arrival-card">
+              <div class="arrival-frame">
+                <span class="tag">Handmade</span>
+                <div class="photo-tile small">
+                  <img src="images/pouch-petite-dome.webp" alt="Petite butter-yellow gingham dome pouch with sage-green piping and a Spring Thing label">
+                </div>
+              </div>
+              <div class="card-info">
+                <div><h3>Quilted Gingham</h3><span class="price">from Rs 349</span></div>
+                <button type="button" class="add-btn js-add" data-name="Quilted Gingham" data-price="349">Add</button>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <div class="arrival-frame">
+                <span class="tag">Handmade</span>
+                <div class="photo-tile">
+                  <img src="images/pouch-box-strawberry.webp" alt="Quilted pink gingham box pouch with three embroidered strawberries and S.T. initials">
+                </div>
+              </div>
+              <div class="card-info">
+                <div><h3>Box Pouch</h3><span class="price">from Rs 199</span></div>
+                <button type="button" class="add-btn js-add" data-name="Box Pouch" data-price="199">Add</button>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <div class="arrival-frame">
+                <span class="tag">Handmade</span>
+                <div class="photo-tile">
+                  <img src="images/pouch-sky-zip.webp" alt="Sky-blue gingham zip pouch with a small embroidered strawberry and tulip and pink piping">
+                </div>
+              </div>
+              <div class="card-info">
+                <div><h3>Zip Pouch</h3><span class="price">from Rs 349</span></div>
+                <button type="button" class="add-btn js-add" data-name="Zip Pouch" data-price="349">Add</button>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <div class="arrival-frame">
+                <span class="tag">Handmade</span>
+                <div class="photo-tile wide">
+                  <img src="images/pouch-daisy-pencil.webp" alt="Long sage-green box pouch printed with cream daisies, with a blush-pink zip">
+                </div>
+              </div>
+              <div class="card-info">
+                <div><h3>Rectangle Pouch</h3><span class="price">from Rs 249</span></div>
+                <button type="button" class="add-btn js-add" data-name="Rectangle Pouch" data-price="249">Add</button>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="carousel-btn" id="next-btn" aria-label="Next pouches">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT: OUR STORY ===== -->
+    <section class="container story" id="story">
+      <div class="story-row">
+        <div class="story-text">
+          <p>We are a small studio in Bhopal that loves soft fabrics, bright colours and tiny details. Every pouch is cut, stitched and finished by hand.</p>
+          <p>Pick your fabric, from gingham to strawberry embroidery and florals, then add a name or initials. We make it just for you, so it carries a little of your story everywhere you go.</p>
+          <a href="#contact" class="arrow-link">
+            <span class="btn btn-pink">More about us</span>
+            <span class="arrow-circle filled" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="collage">
+          <img class="collage-main" src="images/story-sewing.webp" alt="Hands sewing a half-made pink gingham box pouch on a white sewing machine">
+          <img class="collage-circle" src="images/story-initial-k.webp" alt="A script letter K hand-embroidered in red thread on pink gingham, with a tiny pink flower">
+        </div>
+      </div>
+      <p class="big-word" aria-hidden="true">SPRING<br>THING</p>
+    </section>
+
+    <!-- ===== PRODUCTS: OUR COLLECTIONS ===== -->
+    <section class="container collections" id="collections">
+      <h2>Our collections</h2>
+      <div class="arch-row">
+        <a href="collections.html?filter=gingham" class="arch-card">
+          <img src="images/collection-gingham.webp" alt="Yellow, pink and blue gingham pouches with daisies and a spool of pink thread on a linen table">
+          <span>Gingham</span>
+        </a>
+        <a href="collections.html?filter=strawberry" class="arch-card">
+          <img src="images/collection-strawberry.webp" alt="Cream and pink pouches embroidered with strawberries beside fresh strawberries and an embroidery hoop">
+          <span>Strawberry embroidery</span>
+        </a>
+        <a href="collections.html?filter=florals" class="arch-card">
+          <img src="images/collection-florals.webp" alt="Floral quilted pouches with a bunch of pink tulips on white linen">
+          <span>Florals</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact-row">
+        <div class="contact-info">
+          <h2>Make it yours</h2>
+          <p>Tell us the pouch, the fabric and the name. We'll reply with options and a price.</p>
+          <div class="contact-list">
+            <span>Bhopal, Madhya Pradesh</span>
+            <a href="mailto:hello@springthing.example">hello@springthing.example</a>
+            <a href="tel:+919744486703">+91 9744486703</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+
+        <form class="enquiry-form" id="enquiry-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name">
+            <span class="error-msg" id="name-error"></span>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="+91" autocomplete="tel">
+            <span class="error-msg" id="phone-error"></span>
+          </div>
+          <div class="field full">
+            <label for="category">Category</label>
+            <select id="category" name="category">
+              <option>Quilted Gingham Pouches</option>
+              <option>Box Pouches by Size</option>
+              <option>Zip Pouches</option>
+              <option>Rectangle Pouches</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Name or initials, fabric, colours…"></textarea>
+          </div>
+          <!-- hidden spam trap: people never tick this, bots often do -->
+          <input type="checkbox" name="botcheck" id="botcheck" class="visually-hidden" tabindex="-1" aria-hidden="true">
+          <button type="submit" class="btn btn-dark" id="submit-btn">Send enquiry</button>
+          <button type="button" class="btn" id="whatsapp-backup" hidden>Send on WhatsApp instead</button>
+          <p class="form-success" id="form-success" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="container site-footer">
+    <div class="footer-top">
+      <a href="index.html" class="footer-brand">
+        <img src="images/logo.webp" alt="Spring Thing logo: a pink gingham gift tag with flowers">
+        <span>SPRING THING</span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer menu">
+        <a href="#shop">Shop</a>
+        <a href="collections.html">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 Spring Thing. A pocketful of sunshine, handmade in Bhopal.</p>
+  </footer>
+
+  <!-- ===== BAG PANEL (opens from the bag icon) ===== -->
+  <div class="bag-overlay" id="bag-overlay" hidden></div>
+  <aside class="bag-panel" id="bag-panel" aria-label="Your bag" hidden>
+    <div class="bag-head">
+      <h2>Your bag</h2>
+      <button type="button" class="icon-btn" id="bag-close" aria-label="Close bag">✕</button>
+    </div>
+    <ul class="bag-items" id="bag-items"></ul>
+    <p class="bag-total" id="bag-total"></p>
+    <button type="button" class="btn btn-dark" id="bag-whatsapp">Order on WhatsApp</button>
+    <button type="button" class="btn" id="bag-clear">Empty bag</button>
+  </aside>
+
+  <p class="toast" id="toast" role="status" hidden></p>
+
+  <script src="js/script.js"></script>
 </body>
 </html>

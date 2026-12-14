@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections – Spring Thing</title>
+  <meta name="description" content="Gingham, strawberry embroidery and floral pouches, handmade in Bhopal.">
+  <link rel="icon" href="images/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&family=Unbounded:wght@300;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / MENU ===== -->
+  <header class="container site-header">
+    <nav class="main-nav" aria-label="Main menu">
+      <a href="index.html#shop">Shop</a>
+      <a href="collections.html" class="active" aria-current="page">Collections <span class="nav-dot" aria-hidden="true">→</span></a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <a href="index.html" class="logo-text">Spring Thing</a>
+
+    <div class="header-actions">
+      <a href="collections.html" class="icon-btn" aria-label="Search all pouches">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      </a>
+      <button type="button" class="icon-btn" id="bag-button" aria-label="Open bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="bag-count" id="bag-count" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== BANNER / INTRO ===== -->
+    <section class="container page-intro" id="top">
+      <p class="breadcrumb"><a href="index.html">Home</a> / <span>Collections</span></p>
+      <div class="intro-row">
+        <h1>Our<br>collections</h1>
+        <p>Every pouch is handmade in Bhopal and can carry your name or initials. Pick a collection, then make it yours.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter by collection">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All <span>(8)</span></button>
+        <button type="button" class="filter-btn" data-filter="gingham" aria-pressed="false">Gingham <span>(4)</span></button>
+        <button type="button" class="filter-btn" data-filter="strawberry" aria-pressed="false">Strawberry embroidery <span>(1)</span></button>
+        <button type="button" class="filter-btn" data-filter="florals" aria-pressed="false">Florals <span>(3)</span></button>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section class="container" aria-label="Pouches">
+      <div class="product-grid" id="product-grid">
+
+        <article class="product-card" data-collection="gingham">
+          <div class="product-tile tile-yellow">
+            <span class="tag">Gingham</span>
+            <img src="images/pouch-petite-dome.webp" alt="Petite butter-yellow gingham dome pouch with sage-green piping">
+          </div>
+          <div class="product-info">
+            <div><h2>Petite Dome Pouch</h2><span class="price">from Rs 349</span></div>
+            <button type="button" class="add-btn pink js-add" data-name="Petite Dome Pouch" data-price="349">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-collection="gingham">
+          <div class="product-tile tile-berry">
+            <span class="tag">Gingham</span>
+            <img src="images/pouch-cherry-makeup.webp" alt="Quilted cherry-red and white gingham makeup bag with a cream carry handle and gold zip">
+          </div>
+          <div class="product-info">
+            <div><h2>Cherry Makeup Bag</h2><span class="price">from Rs 449</span></div>
+            <button type="button" class="add-btn pink js-add" data-name="Cherry Makeup Bag" data-price="449">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-collection="gingham">
+          <div class="product-tile tile-blue">
+            <span class="tag">Gingham</span>
+            <img src="images/pouch-sky-zip.webp" alt="Sky-blue gingham zip pouch with a tiny embroidered strawberry and tulip">
+          </div>
+          <div class="product-info">
+            <div><h2>Sky Zip Pouch</h2><span class="price">from Rs 349</span></div>
+            <button type="button" class="add-btn pink js-add" data-name="Sky Zip Pouch" data-price="349">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-collection="strawberry">
+          <div class="product-tile tile-berry">
+            <span class="tag">Strawberry</span>
+            <img src="images/pouch-box-strawberry.webp" alt="Small quilted pink gingham box pouch with three embroidered strawberries">
+          </div>
+          <div class="product-info">
+            <div><h2>Strawberry Box Pouch</h2><span class="price">from Rs 199</span></div>
+            <button type="button" class="add-btn pink js-add" data-name="Strawberry Box Pouch" data-price="199">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-collection="gingham">
+          <div class="product-tile tile-lilac">
+            <span class="tag">Gingham</span>
+            <img src="images/pouch-lavender-coin.webp" alt="Small square lavender gingham coin purse with a gold key ring and an embroidered daisy">
+          </div>
+          <div class="product-info">
+            <div><h2>Lavender Coin Purse</h2><span class="price">from Rs 199</span></div>
+            <button type="button" class="add-btn pink js-add" data-name="Lavender Coin Purse" data-price="199">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-collection="florals">
+          <div class="product-tile tile-sky">
+            <span class="tag">Florals</span>
+            <img src="images/pouch-floral-glasses.webp" alt="Slim powder-blue glasses case printed with small white flowers, with a gold zip and cream piping">
+          </div>
+          <div class="product-info">
+            <div><h2>Floral Glasses Case</h2><span class="price">from Rs 299</span></div>
+            <button type="button" class="add-btn pink js-add" data-name="Floral Glasses Case" data-price="299">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-collection="florals">
+          <div class="product-tile tile-sage">
+            <span class="tag">Florals</span>
+            <img src="images/pouch-daisy-pencil.webp" alt="Long sage-green pencil pouch printed with cream daisies">
+          </div>
+          <div class="product-info">
+            <div><h2>Daisy Pencil Pouch</h2><span class="price">from Rs 249</span></div>
+            <button type="button" class="add-btn pink js-add" data-name="Daisy Pencil Pouch" data-price="249">Add</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-collection="florals">
+          <div class="product-tile tile-lavender">
+            <span class="tag">Florals</span>
+            <img src="images/pouch-daisy-envelope.webp" alt="Flat lilac envelope pouch printed with white daisies and pink buds, closed with a fabric-covered button">
+          </div>
+          <div class="product-info">
+            <div><h2>Daisy Envelope Pouch</h2><span class="price">from Rs 299</span></div>
+            <button type="button" class="add-btn pink js-add" data-name="Daisy Envelope Pouch" data-price="299">Add</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== MAKE IT YOURS ===== -->
+    <section class="steps-band">
+      <div class="container">
+        <div class="steps-head">
+          <h2>Make it yours<br>in three steps</h2>
+          <a href="index.html#contact" class="arrow-link">
+            <span class="btn btn-white">Start an enquiry</span>
+            <span class="arrow-circle" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3>Pick a pouch</h3>
+            <p>Choose a shape and size from any collection.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3>Choose your fabric</h3>
+            <p>Gingham, strawberry embroidery, florals or waffle.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3>Add your name</h3>
+            <p>Initials, a name or a little word, embroidered by hand.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="container site-footer">
+    <div class="footer-top">
+      <a href="index.html" class="footer-brand">
+        <img src="images/logo.webp" alt="Spring Thing logo: a pink gingham gift tag with flowers">
+        <span>SPRING THING</span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer menu">
+        <a href="index.html#shop">Shop</a>
+        <a href="collections.html">Collections</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 Spring Thing. A pocketful of sunshine, handmade in Bhopal.</p>
+  </footer>
+
+  <!-- ===== BAG PANEL ===== -->
+  <div class="bag-overlay" id="bag-overlay" hidden></div>
+  <aside class="bag-panel" id="bag-panel" aria-label="Your bag" hidden>
+    <div class="bag-head">
+      <h2>Your bag</h2>
+      <button type="button" class="icon-btn" id="bag-close" aria-label="Close bag">✕</button>
+    </div>
+    <ul class="bag-items" id="bag-items"></ul>
+    <p class="bag-total" id="bag-total"></p>
+    <button type="button" class="btn btn-dark" id="bag-whatsapp">Order on WhatsApp</button>
+    <button type="button" class="btn" id="bag-clear">Empty bag</button>
+  </aside>
+
+  <p class="toast" id="toast" role="status" hidden></p>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
