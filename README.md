@@ -18,8 +18,8 @@ Final project for UI UX Web Coding, BDes Semester 5.
 ```
 index.html          home page
 collections.html    collections page
-css/style.css       all the styling (one external stylesheet, Flexbox layouts)
-js/script.js        bag, carousel arrows, filters and the enquiry form
+style.css           all the styling (one external stylesheet, Flexbox layouts)
+script.js           bag, carousel arrows, filters and the enquiry form
 images/             all photos (WebP)
 ```
 
